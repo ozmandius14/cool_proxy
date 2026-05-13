@@ -15,7 +15,7 @@ import fetch from "node-fetch";
 // import { setupMasqr } from "./Masqr.js";
 import config from "./config.js";
 
-console.log(chalk.yellow("🚀 Starting server..."));
+console.log(chalk.yellow("Starting server..."));
 
 const __dirname = process.cwd();
 const server = http.createServer();
@@ -161,8 +161,9 @@ server.on("upgrade", (req, socket, head) => {
   }
 });
 
+// No one uses emojis, whoever made this is a vibe coder, I'm removing the emoji, just for peace
 server.on("listening", () => {
-  console.log(chalk.green(`🌍 Server is running on http://localhost:${PORT}`));
+  console.log(chalk.green(`Server is running on http://localhost:${PORT}`));
 });
 
 server.listen({ port: PORT });
